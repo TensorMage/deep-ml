@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-02T18:51:52.078Z",
+  "generated_at": "2026-11-15T18:10:41.776Z",
   "items": {
     "math:30": {
       "kind": "math",
@@ -70,6 +70,19 @@
       "last_pushed_at": "2026-10-02T18:51:51.961Z",
       "language": "python",
       "lines": 24
+    },
+    "problem:842": {
+      "kind": "problem",
+      "id": "842",
+      "title": "StandardScaler Fit and Transform",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/842",
+      "path": "problems/0842-standardscaler-fit-and-transform",
+      "first_solved_at": "2026-11-15T18:10:41.813Z",
+      "last_pushed_at": "2026-11-15T18:10:41.813Z",
+      "language": "python",
+      "lines": 14
     }
   }
 }
