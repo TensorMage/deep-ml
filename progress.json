@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T18:58:53.096Z",
+  "generated_at": "2026-12-02T15:55:56.415Z",
   "items": {
     "math:30": {
       "kind": "math",
@@ -109,6 +109,19 @@
       "last_pushed_at": "2026-12-01T18:58:53.072Z",
       "language": "python",
       "lines": 12
+    },
+    "problem:847": {
+      "kind": "problem",
+      "id": "847",
+      "title": "Dummy Classifier Baseline",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/847",
+      "path": "problems/0847-dummy-classifier-baseline",
+      "first_solved_at": "2026-12-02T15:55:55.632Z",
+      "last_pushed_at": "2026-12-02T15:55:55.632Z",
+      "language": "python",
+      "lines": 43
     }
   }
 }
