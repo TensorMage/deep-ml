@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**22** solved · 18 problems · 0 labs · 4 math · 0 intuition
+**23** solved · 19 problems · 0 labs · 4 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -29,6 +29,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Random Train/Validation/Test Split with Shuffling](https://www.deep-ml.com/problems/1058) | easy | 2026-10-02 | [solution](problems/1058-random-train-validation-test-split-with-shuffling) |
 | [Dummy Classifier Baseline](https://www.deep-ml.com/problems/847) | medium | 2026-12-02 | [solution](problems/0847-dummy-classifier-baseline) |
 | [Dummy Regressor Baseline](https://www.deep-ml.com/problems/848) | medium | 2026-12-03 | [solution](problems/0848-dummy-regressor-baseline) |
+| [Precision and Recall at Threshold](https://www.deep-ml.com/problems/849) | medium | 2026-12-14 | [solution](problems/0849-precision-and-recall-at-threshold) |
 | [StandardScaler Fit and Transform](https://www.deep-ml.com/problems/842) | medium | 2026-11-15 | [solution](problems/0842-standardscaler-fit-and-transform) |
 
 ## Math
